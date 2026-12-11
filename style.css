@@ -1,0 +1,159 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+#kopf {
+  flex: 0 0 auto;
+  padding: 8px 10px 4px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+#titel {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+#filter {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.f {
+  flex: 1 1 0;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 0;
+  min-height: 28px;
+  border-radius: 7px;
+  border: 1px solid #3a3a3a;
+  color: #9a9a9a;
+  background: #101010;
+}
+
+.f.an {
+  background: #FE5000;
+  border-color: #FE5000;
+  color: #000;
+}
+
+#zaehler {
+  font-size: 10px;
+  color: #7a7a7a;
+  margin-top: 5px;
+  letter-spacing: 0.03em;
+}
+
+main {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 6px 8px 8px;
+  scrollbar-width: none;
+}
+main::-webkit-scrollbar { display: none; }
+
+.gruppe {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FE5000;
+  margin: 8px 2px 5px;
+}
+.gruppe:first-child { margin-top: 2px; }
+
+.karte {
+  background: #141414;
+  border-radius: 10px;
+  padding: 7px 9px;
+  margin-bottom: 5px;
+  border-left: 3px solid #333;
+}
+.karte.f { border-left-color: #FE5000; }
+.karte.v { border-left-color: #4DA3FF; }
+.karte.sel {
+  background: #ffffff;
+  color: #000;
+}
+.karte.sel .kdatum { color: #333; }
+.karte.sel .khint { color: #555; }
+.karte.sel .krest { color: #b33a00; }
+.karte.sel .krest.jetzt { color: #1a7a1a; }
+.karte.sel .ktitel { color: #000; }
+
+.zeile1 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.ktitel {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.krest {
+  font-size: 12px;
+  font-weight: 700;
+  color: #FE5000;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+.karte.v .krest { color: #4DA3FF; }
+.krest.jetzt { color: #6ee06e; }
+
+.kdatum {
+  font-size: 11px;
+  color: #a8a8a8;
+  margin-top: 2px;
+  line-height: 1.25;
+}
+
+.khint {
+  font-size: 10px;
+  color: #6f6f6f;
+  margin-top: 2px;
+  line-height: 1.25;
+}
+
+.leer, .fehler {
+  padding: 20px 10px;
+  text-align: center;
+  font-size: 13px;
+  color: #8a8a8a;
+  line-height: 1.4;
+}
+.fehler { color: #FE5000; }
+
+#fuss {
+  flex: 0 0 auto;
+  height: 20px;
+  border-top: 1px solid #222;
+  font-size: 9px;
+  color: #5f5f5f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.04em;
+}
